@@ -1,3 +1,8 @@
+> [!CAUTION]
+> This fork is just meant as a learning experience and experiment in neurosymbolics. 
+> We are using vibe coding as a tool to run experiments fast and the fork should at
+> best only be used as inspiration. It is not a usable product.
+
 # Scallop
 
 | [Website](https://scallop-lang.github.io) | [Documentation](https://scallop-lang.github.io/doc) | [Playground](https://scallop.build) | [Download](https://github.com/scallop-lang/scallop/releases) | [Publications](https://www.scallop-lang.org/resources.html#section-3) |
